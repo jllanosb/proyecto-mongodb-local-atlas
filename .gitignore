@@ -1,0 +1,7 @@
+node_modules/
+.env
+.myenv
+myenv
+env
+*.log
+.DB_Store
