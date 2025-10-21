@@ -17,3 +17,11 @@
     "nodemon": "^3.1.10"
   }
 }
+{
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "local": "USE_ATLAS=false node src/index.js",
+    "atlas": "USE_ATLAS=true node src/index.js"
+  }
+}
